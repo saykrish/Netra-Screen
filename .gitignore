@@ -1,5 +1,4 @@
 # Data (git-ignored)
-data/
 !data/.gitkeep
 
 # Python
