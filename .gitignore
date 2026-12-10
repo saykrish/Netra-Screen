@@ -1,0 +1,30 @@
+# Data (git-ignored)
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+ml/checkpoints/
+ml/*.pt
+ml/*.pth
+
+# Node / Vite / Playwright
+node_modules/
+app/node_modules/
+app/dist/
+app/dev-dist/
+app/test-results/
+app/playwright-report/
+app/blob-report/
+app/playwright/.cache/
+app/public/ort/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
